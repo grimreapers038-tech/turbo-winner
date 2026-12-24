@@ -34,6 +34,24 @@ const captionStyle = {
   textAlign: 'center',
 };
 
+const deviceStyle = {
+  display: 'block',
+  marginTop: 8,
+  paddingTop: 8,
+  borderTop: '1px solid #1e293b',
+  fontSize: 10,
+  color: '#64748b',
+  textAlign: 'center',
+  lineHeight: 1.7,
+  overflowWrap: 'anywhere',
+};
+
+const deviceLineStyle = {
+  display: 'block',
+  marginTop: 2,
+  color: '#00f3ff',
+};
+
 export default function CyberReaperCard() {
   return (
     <figure style={cardStyle}>
@@ -49,6 +67,12 @@ export default function CyberReaperCard() {
       />
       <figcaption style={captionStyle}>
         GRIM REAPER KERNALS &bull; NEURAL DAEMON ARCHIVE
+        <span style={deviceStyle}>
+          MOTO G STYLUS - 2025 (XT2517V)
+          <br />
+          6.6.118-android15-8-gc901ea41aa32-ab15981388-4k
+          <span style={deviceLineStyle}>GRIM REAPER RUN ON KERNALS ON THIS PHONE</span>
+        </span>
       </figcaption>
     </figure>
   );
