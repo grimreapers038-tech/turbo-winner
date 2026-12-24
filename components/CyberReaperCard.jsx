@@ -34,21 +34,45 @@ const captionStyle = {
   textAlign: 'center',
 };
 
+const deviceStyle = {
+  display: 'block',
+  marginTop: 8,
+  paddingTop: 8,
+  borderTop: '1px solid #1e293b',
+  fontSize: 10,
+  color: '#64748b',
+  textAlign: 'center',
+  lineHeight: 1.7,
+  overflowWrap: 'anywhere',
+};
+
+const deviceLineStyle = {
+  display: 'block',
+  marginTop: 2,
+  color: '#00f3ff',
+};
+
 export default function CyberReaperCard() {
   return (
     <figure style={cardStyle}>
       <div style={headerStyle}>
         <span>GNU // UNIT-01</span>
-        <span>ASSET: 31748.JPG</span>
+        <span>ASSET: KERNEL-SKULL.JPG</span>
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="https://images.pexels.com/photos/6125180/pexels-photo-6125180.jpeg?auto=compress&cs=tinysrgb&h=900&w=900"
-        alt="Grim Reaper Placeholder - Cybernetic Gnu Character"
+        src="/kernel-skull.jpg"
+        alt="Grim Reaper kernel skull placeholder"
         style={imageStyle}
       />
       <figcaption style={captionStyle}>
-        GRIM REAPER PLACEHOLDER &bull; NEURAL DAEMON ARCHIVE
+        GRIM REAPER KERNALS &bull; NEURAL DAEMON ARCHIVE
+        <span style={deviceStyle}>
+          MOTO G STYLUS - 2025 (XT2517V)
+          <br />
+          6.6.118-android15-8-gc901ea41aa32-ab15981388-4k
+          <span style={deviceLineStyle}>GRIM REAPER RUN ON KERNALS ON THIS PHONE</span>
+        </span>
       </figcaption>
     </figure>
   );
