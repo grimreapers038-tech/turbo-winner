@@ -39,16 +39,16 @@ export default function CyberReaperCard() {
     <figure style={cardStyle}>
       <div style={headerStyle}>
         <span>GNU // UNIT-01</span>
-        <span>ASSET: 31748.JPG</span>
+        <span>ASSET: KERNEL-SKULL.JPG</span>
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="https://images.pexels.com/photos/6125180/pexels-photo-6125180.jpeg?auto=compress&cs=tinysrgb&h=900&w=900"
-        alt="Grim Reaper Placeholder - Cybernetic Gnu Character"
+        src="/kernel-skull.jpg"
+        alt="Grim Reaper kernel skull placeholder"
         style={imageStyle}
       />
       <figcaption style={captionStyle}>
-        GRIM REAPER PLACEHOLDER &bull; NEURAL DAEMON ARCHIVE
+        GRIM REAPER KERNALS &bull; NEURAL DAEMON ARCHIVE
       </figcaption>
     </figure>
   );
